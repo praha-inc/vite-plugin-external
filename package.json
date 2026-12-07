@@ -69,7 +69,7 @@
   "peerDependencies": {
     "vite": ">=6.0.0"
   },
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "publishConfig": {
     "provenance": true
   }
