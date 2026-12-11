@@ -59,7 +59,7 @@
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "24.19.4",
     "memfs": "4.80.1",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "pkg-pr-new": "0.0.95",
     "typescript": "7.0.2",
